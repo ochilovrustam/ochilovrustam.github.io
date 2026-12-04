@@ -24,7 +24,7 @@
   <a class="back" href="index.html#projects">← All projects</a>
   <h1>LineCraft: Low-Cost 2D CNC Plotter</h1>
   <p class="meta">NewUU Manufacturing Lab · 2025 – 2026</p>
-  <p class="meta">&ldquo;Mirzo Ulugbek Vorislari&rdquo; national competition, 2026: 1st of 25 teams at the district stage; top 5 of 50 at the Tashkent regional stage · Exhibited at Maker Faire Tashkent 2025 (Certificate of Appreciation)</p>
+  <p class="meta">Winner at the &ldquo;Mirzo Ulugbek Vorislari&rdquo; national competition, district stage, 2026 · Exhibited at Maker Faire Tashkent 2025 (Certificate of Appreciation)</p>
   <p class="role">Team lead</p>
   <div class="p-links">
     <a href="https://drive.google.com/file/d/1xDufo2MwvEGcvz0EBGJ28vb7ENCrnHa4/view">Video</a>
@@ -45,39 +45,6 @@
   </figure>
   <p>The machine has two axes. The pen carriage rides on steel rods and is pulled by a GT2 belt for the X axis, while the bed holding the paper slides on its own rods for the Y axis. Each axis is driven by a small 28BYJ-48 stepper motor through a ULN2003 driver board, and an MG90S servo lifts the pen between strokes. An Arduino Nano running GRBL firmware controls everything. The 3D-printed brackets hold the rods, motors and pulleys.</p>
   <p>Standard GRBL is written for stepper drivers that take step and direction signals, while the 28BYJ-48 motors are driven coil by coil through the ULN2003 boards. We used the Costycnc version of GRBL, which drives these motors directly by switching their four coils in a half-step sequence, and adapted it to our machine. The X motor runs on pins D2–D5, the Y motor on A0–A3, and the servo gets its PWM signal on D11.</p>
-  <figure>
-    <svg viewBox="0 0 720 360" role="img" aria-label="Wiring of the plotter: power supply, Arduino Nano, two ULN2003 drivers with 28BYJ-48 steppers, and the pen servo" style="width:100%;height:auto;background:#111113;border:1px solid #2a2a2e;border-radius:14px;font-family:inherit">
-      <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#6e6e73"/></marker></defs>
-      <g fill="none" stroke="#6e6e73" stroke-width="2">
-        <path d="M150 180 H250" marker-end="url(#ar)"/>
-        <path d="M410 150 C450 150 450 85 490 85" marker-end="url(#ar)"/>
-        <path d="M410 180 C450 180 450 180 490 180" marker-end="url(#ar)"/>
-        <path d="M410 210 C450 210 450 280 490 280" marker-end="url(#ar)"/>
-      </g>
-      <g stroke="#e5484d" stroke-width="1.5" stroke-dasharray="5 5" fill="none">
-        <path d="M85 210 V320 H560 V305"/><path d="M560 320 V320"/><path d="M85 320 H560 M560 320 V205"/>
-      </g>
-      <g font-size="15" fill="#f5f5f7" text-anchor="middle">
-        <rect x="20" y="145" width="130" height="70" rx="10" fill="#1c1c1f" stroke="#2a2a2e"/>
-        <text x="85" y="176">5 V, 2 A</text><text x="85" y="196" fill="#a1a1a6" font-size="13">power supply</text>
-        <rect x="250" y="120" width="160" height="120" rx="10" fill="#0a2a4d" stroke="#2997ff"/>
-        <text x="330" y="168">Arduino Nano</text><text x="330" y="190" fill="#a1a1a6" font-size="13">modified GRBL</text>
-        <text x="330" y="208" fill="#a1a1a6" font-size="13">G-code over USB</text>
-        <rect x="490" y="55" width="200" height="60" rx="10" fill="#1c1c1f" stroke="#2a2a2e"/>
-        <text x="590" y="81">ULN2003 → 28BYJ-48</text><text x="590" y="100" fill="#a1a1a6" font-size="13">X axis: pen carriage</text>
-        <rect x="490" y="150" width="200" height="60" rx="10" fill="#1c1c1f" stroke="#2a2a2e"/>
-        <text x="590" y="176">ULN2003 → 28BYJ-48</text><text x="590" y="195" fill="#a1a1a6" font-size="13">Y axis: bed</text>
-        <rect x="490" y="250" width="200" height="55" rx="10" fill="#1c1c1f" stroke="#2a2a2e"/>
-        <text x="590" y="274">MG90S servo</text><text x="590" y="292" fill="#a1a1a6" font-size="13">pen / stylus up–down</text>
-      </g>
-      <g font-size="12" fill="#a1a1a6" style="paint-order:stroke" stroke="#111113" stroke-width="5" stroke-linejoin="round">
-        <text x="160" y="172">5 V</text>
-        <text x="404" y="112">D5 D4 D3 D2</text><text x="416" y="170">A3 A2 A1 A0</text><text x="424" y="252">D11</text>
-        <text x="190" y="340" fill="#e5484d">5 V also feeds both driver boards and the servo</text>
-      </g>
-    </svg>
-    <figcaption>How the electronics connect. No limit switches: the machine is zeroed by hand before each drawing.</figcaption>
-  </figure>
   <table class="specs">
     <tr><td>Controller</td><td>Arduino Nano (ATmega328P), GRBL firmware</td></tr>
     <tr><td>Motors</td><td>2 × 28BYJ-48 steppers with ULN2003 drivers</td></tr>
