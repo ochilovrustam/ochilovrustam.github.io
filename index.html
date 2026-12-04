@@ -20,7 +20,8 @@
   <a href="#education">Education</a>
 </div></nav>
 
-<header class="hero" id="top"><div class="container">
+<header class="hero" id="top"><div class="container hero-grid">
+  <div class="hero-text">
   <p class="kicker">Mechanical Engineering Student · Mechatronics &amp; Robotics</p>
   <h1>Hi, I'm <span>Rustam</span></h1>
   <p>I'm a third-year mechanical engineering student at New Uzbekistan University in Tashkent and a mechatronics engineer at the KIUT R&amp;D Centre. I design and build robots and mechanisms, from CAD and fabrication to electronics and testing.</p>
@@ -30,6 +31,8 @@
     <a class="btn" href="cv.pdf">CV</a>
     <a class="btn" href="https://github.com/ochilovrustam">GitHub</a>
   </div>
+  </div>
+  <canvas id="hero3d" aria-hidden="true"></canvas>
 </div></header>
 
 <section id="projects"><div class="container">
@@ -104,28 +107,43 @@
 
 <section id="experience"><div class="container">
   <div class="sec-head"><h2>Experience</h2></div>
-  <div class="timeline">
-    <div class="item">
-      <div class="when">06/2026 – present</div>
-      <h3>Mechatronics Engineer</h3>
-      <p class="where">KIUT R&amp;D Centre, Tashkent</p>
-      <ul><li>University guide robot: architecture, components and BOM, full electrical system, and integration of the design, ROS 2 and AI/speech work</li></ul>
+  <div class="xp">
+    <div class="x-item current">
+      <div class="x-logo"><img src="images/icon-kiut.png" alt=""></div>
+      <div class="x-body">
+        <h3>Mechatronics Engineer <span class="x-when">06/2026 – present</span></h3>
+        <p class="x-org"><span>KIUT R&amp;D Centre</span> · Tashkent</p>
+        <ul>
+          <li>University guide robot: architecture, components and BOM</li>
+          <li>Full electrical system</li>
+          <li>Integration of the design, ROS 2 and AI/speech work</li>
+        </ul>
+      </div>
     </div>
-    <div class="item">
-      <div class="when">08/2026 – 12/2026</div>
-      <h3>Undergraduate Researcher</h3>
-      <p class="where">Department of Mathematics, Khalifa University, Abu Dhabi · Supervisor: Prof. Partha Guha</p>
-      <ul>
-        <li>Co-authoring a review paper covering quaternions, rotation groups, dual quaternions, screw theory, pose interpolation, quaternion calculus and their robotics applications</li>
-        <li>Validated Python simulation results for forward kinematics, pose interpolation, IMU orientation estimation and Jacobian-based pose tracking, comparing dual-quaternion and matrix methods</li>
-        <li>Studied gyroscope drift and sensor fusion with a complementary filter, and the effect of arm singularities on tracking with damped least squares</li>
-      </ul>
+    <div class="x-item">
+      <div class="x-logo"><img src="images/icon-ku.png" alt=""></div>
+      <div class="x-body">
+        <h3>Undergraduate Researcher <span class="x-when">08/2026 – 12/2026</span></h3>
+        <p class="x-org"><span>Khalifa University</span> · Abu Dhabi</p>
+        <p class="x-sub">Department of Mathematics · Supervisor: Prof. Partha Guha</p>
+        <ul>
+          <li>Co-authoring a review paper covering quaternions, rotation groups, dual quaternions, screw theory, pose interpolation, quaternion calculus and their robotics applications</li>
+          <li>Validated Python simulation results for forward kinematics, pose interpolation, IMU orientation estimation and Jacobian-based pose tracking, comparing dual-quaternion and matrix methods</li>
+          <li>Studied gyroscope drift and sensor fusion with a complementary filter, and the effect of arm singularities on tracking with damped least squares</li>
+        </ul>
+      </div>
     </div>
-    <div class="item">
-      <div class="when">01/2025 – 05/2026</div>
-      <h3>Undergraduate Lab Engineer, Design and Mechatronics</h3>
-      <p class="where">Manufacturing Lab, New Uzbekistan University</p>
-      <ul><li>Led the LineCraft CNC plotter; co-developed the concept and procurement plan for a low-cost humanoid robot; supported the electronics of other lab projects</li></ul>
+    <div class="x-item">
+      <div class="x-logo"><img src="images/icon-newuu.png" alt=""></div>
+      <div class="x-body">
+        <h3>Undergraduate Lab Engineer, Design and Mechatronics <span class="x-when">01/2025 – 05/2026</span></h3>
+        <p class="x-org"><span>Manufacturing Lab, New Uzbekistan University</span> · Tashkent</p>
+        <ul>
+          <li>Led the LineCraft CNC plotter</li>
+          <li>Co-developed the concept and procurement plan for a low-cost humanoid robot</li>
+          <li>Supported the electronics of other lab projects</li>
+        </ul>
+      </div>
     </div>
   </div>
 </div></section>
@@ -176,5 +194,6 @@
 </div></section>
 
 <footer>© Rustam Ochilov · 2026</footer>
+<script src="hero3d.js" defer></script>
 </body>
 </html>
