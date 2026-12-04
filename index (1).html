@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rustam Ochilov · Mechanical Engineering</title>
+<meta name="description" content="Rustam Ochilov, mechanical engineering student in Tashkent. Projects in mechatronics, robotics and experimental hardware.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav><div class="container">
+  <a class="brand" href="#top">Rustam Ochilov</a>
+  <a href="#projects">Projects</a>
+  <a href="#experience">Experience</a>
+  <a href="#skills">Skills</a>
+  <a href="#education">Education</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="container">
+  <p class="kicker">Mechanical Engineering Student · Mechatronics &amp; Robotics</p>
+  <h1>Hi, I'm <span>Rustam</span></h1>
+  <p>I'm a third-year mechanical engineering student at New Uzbekistan University in Tashkent and a mechatronics engineer at the KIUT R&amp;D Centre. I design and build robots and mechanisms, from CAD and fabrication to electronics and testing.</p>
+  <div class="btns">
+    <a class="btn primary" href="#projects">See my work</a>
+    <a class="btn" href="mailto:r.ochilov@newuu.uz">Get in touch</a>
+    <a class="btn" href="cv.pdf">CV</a>
+    <a class="btn" href="https://github.com/ochilovrustam">GitHub</a>
+  </div>
+</div></header>
+
+<section id="projects"><div class="container">
+  <div class="sec-head">
+    <h2>Projects</h2>
+    <p>Machines I have designed and built, from mechanism to electronics to control.</p>
+  </div>
+
+  <!-- 1. Guide robot -->
+  <article class="project">
+    <a class="p-img" href="guide-robot.html"><img src="gr-render.jpg" alt="University guide robot render"></a>
+    <div class="p-body">
+      <p class="p-meta">KIUT R&amp;D Centre · 06/2026 – present · Presented at <a href="https://www.euronews.com/2026/11/03/innoweek-2026-showcases-advances-in-robotics-aviation-and-clean-energy">InnoWeek 2026</a></p>
+      <h3><a href="guide-robot.html" style="color:inherit">University Guide Robot</a></h3>
+      <p class="p-role">Lead mechatronics engineer · Team of 4</p>
+      <p class="desc">A 120 cm, 18 kg robot that meets visitors, answers their questions and guides them around a university building. I designed its architecture, components and BOM on a $3,000 budget, and built the full electrical system.</p>
+      <div class="tags"><span>System integration</span><span>Power &amp; electronics</span><span>Raspberry Pi 5 &amp; Pico</span><span>Sensor fusion</span></div>
+      <div class="p-links"><a href="guide-robot.html">Project page →</a></div>
+    </div>
+  </article>
+
+  <!-- 2. Table tennis launcher -->
+  <article class="project">
+    <div class="p-img">Photos coming soon</div>
+    <div class="p-body">
+      <p class="p-meta">KIUT lab · 03/2026 – 05/2026</p>
+      <h3>Table Tennis Ball Launcher</h3>
+      <p class="p-role">Lead · Design · Electronics</p>
+      <p class="desc">A launcher built for under $200: two brushless wheels launch the ball, a servo aims it and a geared motor feeds it. I conceptualized, designed and tested the 3D-printed feeder, raising feeding reliability from about 80% to nearly 100%.</p>
+      <div class="tags"><span>3D printing</span><span>STM32</span><span>Brushless motors</span><span>Prototyping</span></div>
+    </div>
+  </article>
+
+  <!-- 3. Zoetrope -->
+  <article class="project">
+    <div class="p-img"><img src="zt-assembled.jpg" alt="Large 3D zoetrope with slotted drum"></div>
+    <div class="p-body">
+      <p class="p-meta">Art Engineering 2026 exhibition, KIUT · 03/2026 – 04/2026</p>
+      <h3>3D Zoetrope</h3>
+      <p class="p-role">Design · Fabrication · Team of 3</p>
+      <p class="desc">A large-scale 3D zoetrope: 40 human figures and 40 trees that grow and are cut down frame by frame, on a 1.5 m hand-rotated platform with 40 slits, presenting a short animation of human impact on nature. Designed in SolidWorks and laser-cut from plywood.</p>
+      <div class="tags"><span>SolidWorks</span><span>Laser cutting</span><span>Large mechanism</span></div>
+    </div>
+  </article>
+
+  <!-- 4. CNC plotter -->
+  <article class="project">
+    <a class="p-img" href="cnc-plotter.html"><img src="cnc-sand-machine.jpg" alt="LineCraft plotter with a sand tray"></a>
+    <div class="p-body">
+      <p class="p-meta">NewUU Manufacturing Lab · 2025 – 2026 · 1st of 25 teams at the district stage; top 5 of 50 at the Tashkent regional stage</p>
+      <h3>LineCraft: Low-Cost CNC Plotter</h3>
+      <p class="p-role">Team lead</p>
+      <p class="desc">A plotter built for under $50 that turns photos into drawings: first with a pen on paper, then rebuilt to draw in sand. Exhibited at Maker Faire Tashkent 2025.</p>
+      <div class="tags"><span>Mechanical design</span><span>Electronics</span><span>GRBL</span><span>Arduino</span></div>
+      <div class="p-links"><a href="cnc-plotter.html">Project page →</a><a href="https://drive.google.com/file/d/1xDufo2MwvEGcvz0EBGJ28vb7ENCrnHa4/view">Video</a><a href="https://github.com/ochilovrustam/linecraft-grbl">Code</a></div>
+    </div>
+  </article>
+
+  <!-- 5. Smart alarm -->
+  <article class="project">
+    <a class="p-img" href="https://github.com/Natenyt/esp32-smart-alarm"><img src="sa-exploded.jpg" alt="Exploded view of the smart alarm enclosure with the ESP32-CAM, display and speaker"></a>
+    <div class="p-body">
+      <p class="p-meta">Team project · 01/2026</p>
+      <h3>Smart Alarm (ESP32-CAM)</h3>
+      <p class="p-role">Design · Assembly · Electronics</p>
+      <p class="desc">An alarm clock that stops only when you scan a QR code sent to your phone. I designed the wall-mounted enclosure in SolidWorks, 3D printed and assembled it, and built the electronics: ESP32-CAM, speaker and 4&#8209;digit display.</p>
+      <div class="tags"><span>SolidWorks</span><span>3D printing</span><span>ESP32-CAM</span><span>Battery powered</span></div>
+      <div class="p-links"><a href="https://github.com/Natenyt/esp32-smart-alarm">Code</a></div>
+    </div>
+  </article>
+</div></section>
+
+<section id="experience"><div class="container">
+  <div class="sec-head"><h2>Experience</h2></div>
+  <div class="timeline">
+    <div class="item">
+      <div class="when">06/2026 – present</div>
+      <h3>Mechatronics Engineer</h3>
+      <p class="where">KIUT R&amp;D Centre, Tashkent</p>
+      <ul><li>University guide robot: architecture, components and BOM, full electrical system, and integration of the design, ROS 2 and AI/speech work</li></ul>
+    </div>
+    <div class="item">
+      <div class="when">08/2026 – 12/2026</div>
+      <h3>Undergraduate Researcher</h3>
+      <p class="where">Department of Mathematics, Khalifa University, Abu Dhabi · Supervisor: Prof. Partha Guha</p>
+      <ul>
+        <li>Co-authoring a review paper on quaternions, dual quaternions and their applications in robotics</li>
+        <li>Validated Python simulations of forward kinematics, pose interpolation, IMU orientation estimation and Jacobian-based pose tracking</li>
+      </ul>
+    </div>
+    <div class="item">
+      <div class="when">01/2025 – 05/2026</div>
+      <h3>Undergraduate Lab Engineer, Design and Mechatronics</h3>
+      <p class="where">Manufacturing Lab, New Uzbekistan University</p>
+      <ul><li>Led the LineCraft CNC plotter; co-developed the concept and procurement plan for a low-cost humanoid robot; supported the electronics of other lab projects</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills"><div class="container">
+  <div class="sec-head"><h2>Skills</h2></div>
+  <div class="skills">
+    <div class="skill"><h3>CAD</h3><p>SolidWorks, Siemens NX, Fusion 360, AutoCAD</p></div>
+    <div class="skill"><h3>Simulation</h3><p>ANSYS (structural, rigid body dynamics), Abaqus</p></div>
+    <div class="skill"><h3>Fabrication</h3><p>3D printing (FDM), slicing, laser cutting, prototyping</p></div>
+    <div class="skill"><h3>Electronics</h3><p>Raspberry Pi, Pico, STM32, Arduino, brushless motors and ESCs, motor drivers, power distribution, wiring, PLC programming</p></div>
+    <div class="skill"><h3>Programming</h3><p>C++, MATLAB, LaTeX</p></div>
+    <div class="skill"><h3>Languages</h3><p>Uzbek (native), English (advanced), Russian (basic), German (basic)</p></div>
+  </div>
+</div></section>
+
+<section id="education"><div class="container">
+  <div class="sec-head"><h2>Education</h2></div>
+  <div class="edu">
+    <h3>BSc Mechanical Engineering</h3>
+    <p class="where">New Uzbekistan University, Tashkent · Expected 05/2028 · GPA 3.82/4.5</p>
+    <h3>Exchange semester, Mechanical Engineering</h3>
+    <p class="where">Khalifa University, Abu Dhabi · Fall 2026</p>
+    <h3>Global Summer School: Intelligent Robot</h3>
+    <p class="where">Harbin Institute of Technology, China · 07/2026</p>
+  </div>
+</div></section>
+
+<footer>© Rustam Ochilov · Last updated December 2026</footer>
+</body>
+</html>
