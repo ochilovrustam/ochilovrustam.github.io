@@ -1,6 +1,6 @@
 /* Hero particle animation: gear pair -> sphere -> ball bearing -> robot arm. Plain canvas, no libraries. */
 (function(){
-var N=2400,TAU=Math.PI*2,fr=function(x){return x-Math.floor(x)},RND=Math.random;
+var N=3400,TAU=Math.PI*2,fr=function(x){return x-Math.floor(x)},RND=Math.random;
 function prof(k){return k<0.12?k/0.12:k<0.42?1:k<0.54?1-(k-0.42)/0.12:0}
 /* sample from weighted generators -> {b:body ids, l:local xyz} */
 function sample(parts){var b=new Uint8Array(N),l=new Float32Array(N*3),tot=0,i;for(i=0;i<parts.length;i++)tot+=parts[i][0];for(i=0;i<N;i++){var u=RND()*tot,k=0;while(u>parts[k][0]){u-=parts[k][0];k++}var p=parts[k][2]();b[i]=parts[k][1];l[i*3]=p[0];l[i*3+1]=p[1];l[i*3+2]=p[2]}return{b:b,l:l}}
@@ -55,11 +55,11 @@ var light=new Uint8Array(N);for(var i=0;i<N;i++)light[i]=RND()<0.2?1:0;
 var A=new Float32Array(N*3),B=new Float32Array(N*3),t=0,running=true,visible=true;
 function draw(){var per=6,n=ORDER.length,sg=Math.floor(t/per)%n,nx=(sg+1)%n,k=fr(t/per),e=k<0.7?0:(k-0.7)/0.3,ee=e*e*(3-2*e);
  ORDER[sg].fill(t,A);if(ee>0)ORDER[nx].fill(t,B);
- var ry=Math.sin(t*0.25)*0.6,rx=0.3+Math.sin(t*0.2)*0.15,cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx),sc=Math.min(W,H)*0.25,f=6.5;
+ var ry=Math.sin(t*0.25)*0.6,rx=0.3+Math.sin(t*0.2)*0.15,cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx),sc=Math.min(W*0.24,H*0.3),f=6.5;
  ctx.clearRect(0,0,W,H);
  for(var i=0;i<N;i++){var j=i*3,x=A[j],y=A[j+1],z=A[j+2];if(ee>0){x+=(B[j]-x)*ee;y+=(B[j+1]-y)*ee;z+=(B[j+2]-z)*ee}
   var x1=x*cy+z*sy,z1=-x*sy+z*cy,y1=y*cx-z1*sx,z2=y*sx+z1*cx,p=f/(f-z2),d=Math.max(0,Math.min(1,(z2+1.8)/3.6)),al=0.4+0.55*d;
-  ctx.fillStyle=light[i]?'rgba(223,230,245,'+al+')':'rgba(74,111,181,'+al+')';var s=(1.1+d*1.1)*p;ctx.fillRect(W/2+x1*sc*p-s/2,H/2-y1*sc*p-s/2,s,s)}}
+  ctx.fillStyle=light[i]?'rgba(223,230,245,'+al+')':'rgba(74,111,181,'+al+')';var s=(1.3+d*1.3)*p;ctx.fillRect(W/2+x1*sc*p-s/2,H/2-y1*sc*p-s/2,s,s)}}
 if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){t=1;draw();return}
 if('IntersectionObserver' in window)new IntersectionObserver(function(en){visible=en[0].isIntersecting}).observe(cv);
 document.addEventListener('visibilitychange',function(){running=!document.hidden});
